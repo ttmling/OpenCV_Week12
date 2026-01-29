@@ -2,7 +2,7 @@
 
 ## 1️⃣ Giới thiệu
 Dự án **Hand Gesture for Cursor Control** cho phép người dùng điều khiển con trỏ chuột máy tính thông qua các **cử chỉ tay** được nhận diện từ webcam trong **thời gian thực**.  
-Hệ thống sử dụng mô hình nhận diện bàn tay có sẵn của **Google MediaPipe**, không yêu cầu huấn luyện mô hình mới.
+Hệ thống được xây dựng dựa trên Google MediaPipe Tasks API (Vision) và tích hợp mô hình Hand Landmarker (.task) để thực hiện suy luận nhận diện bàn tay, giúp tối ưu hiệu năng và tăng tính ổn định khi triển khai.
 
 ---
 
@@ -22,8 +22,6 @@ Hệ thống hỗ trợ các thao tác chuột cơ bản thông qua cử chỉ t
 - 🖱️ **Điều khiển chuột**: PyAutoGUI
 - 🧠 **Quản lý logic**: State Machine(`state_machine.py`)
 
-### 💠 Luồng xử lý
-- Webcam → Hand Landmarker → Xử lý cử chỉ → Quản lý trạng thái → Hành động chuột
 ### 💠 Cấu trúc thư mục
 ```
 hand_gesture_mouse/
